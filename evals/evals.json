@@ -1,0 +1,23 @@
+{
+  "skill_name": "spckit2jirafmt-imptak-skill",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I just finished implementing the fix for the login crash bug using spec-kit. The spec is in specs/003-login-crash-fix/. Please upload the task to Jira.",
+      "expected_output": "A Jira-ready HTML document following Template A (BUG/Problem Fix) with sections: Background, Problem Analysis, Solution, Implementation, Verification. Content should be concise, use bullet points/tables, reference large files by path. Final output is Jira HTML from md2jira-html-skill.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "We finished the spec-kit implementation for the new CSV export feature (specs/007-csv-export/). Can you format the Jira task and update it?",
+      "expected_output": "A Jira-ready HTML document following Template B (Requirement) with sections: Requirements, Specification/Description, Features/Optimization, Implementation, Verification. Concise, structured, with file path references. Final output is Jira HTML from md2jira-html-skill.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "The spec-kit cycle for the API rate limiting optimization is done. Can you prepare the Jira ticket content from specs/012-api-rate-limiting/?",
+      "expected_output": "A Jira-ready HTML document following Template B (Requirement/Optimization) with appropriate sections. Rate limiting optimization should be classified as requirement (not bug). Concise with bullet lists and tables. Final output is Jira HTML.",
+      "files": []
+    }
+  ]
+}
